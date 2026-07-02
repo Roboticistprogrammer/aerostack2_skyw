@@ -1,0 +1,15 @@
+repositories:
+  aerostack2:
+    type: git
+    url: https://github.com/aerostack2/aerostack2.git
+    version: 100489132bea95d0827bfe515ba5fc81578d624f
+
+  as2_platform_pixhawk:
+    type: git
+    url: https://github.com/aerostack2/as2_platform_pixhawk.git
+    version: 482563ba979baea965df918995c141a362e26637
+
+  px4_msgs:
+    type: git
+    url: https://github.com/PX4/px4_msgs.git
+    version: ffb6e80e1c17e5714395611a020c282a87af8fa4
